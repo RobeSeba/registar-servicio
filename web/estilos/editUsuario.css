@@ -1,0 +1,18 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 15 jun. 2025, 4:43:45 p. m.
+    Author     : Roberto
+*/
+
+.nav-item .nav-link{
+    color: white;
+    font-size: 20px;
+}
+
+.nav-item .nav-link.active{
+    color:black;
+    font-weight: bold;
+}

@@ -1,0 +1,35 @@
+
+h1{
+    text-align: center;
+    margin-top: 30px;
+}
+.boton-radio{
+    display: inline-block;
+    margin:0px 25px;
+}
+.form-laptop,.form-pc{
+    display: none;
+    padding-right: 0;
+    padding-left: 0;
+}
+.servicios{
+    padding-right: 0;
+    padding-left: 0;
+}
+.botton{
+    width: 100%;
+    margin-bottom: 20px;
+}
+.nav-item .nav-link{
+    color: white;
+    font-size: 20px;
+}
+.nav-item .nav-link.active{
+    color:black;
+    font-weight: bold;
+}
+.error{
+    display: none;
+    color:red;
+    font-size: 16px;
+}
